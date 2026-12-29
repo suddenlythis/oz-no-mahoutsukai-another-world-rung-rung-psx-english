@@ -1,0 +1,13 @@
+The Wizard of Oz: Another World - Rung Rung (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+da688a0661e312a0efbe31905fd8cf21d26af28e  RungRung-EN-v1.0.zip
+
+Files inside the zip
+28b0783b622eb21d96a3df68143002767166d2f4  RungRung-EN-v1.0.xdelta
+
+Your original files
+1451c476a27b3be29e846e2affe02b62a3c58816  Oz no Mahoutsukai - Another World - Rung Rung (Japan).bin
+
+After patching
+363c6a2f9e7ec449ccb739d4b1b088c0a7b92501  Oz no Mahoutsukai - Another World - Rung Rung (English).bin
